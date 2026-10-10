@@ -1,1 +1,1 @@
-This wiki describes stack-exchange-markdown-retriever 2.0.0 and was last updated on 2026-09-29. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/stack-exchange-markdown-retriever/issues).
+This wiki describes stack-exchange-markdown-retriever 2.0.0 and was last updated on 2026-09-29. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/stack-exchange-markdown-retriever/issues). On npm: [stack-exchange-markdown-retriever](https://www.npmjs.com/package/stack-exchange-markdown-retriever).
